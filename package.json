@@ -25,14 +25,14 @@
 	},
 	"homepage": "https://github.com/szenario-fordesigners/craft-vite-starter/#readme",
 	"devDependencies": {
-		"@types/node": "26.6.6",
-		"@tailwindcss/vite": "4.3.3",
+		"@types/node": "26.6.11",
+		"@tailwindcss/vite": "4.3.5",
 		"@destination/prettier-plugin-twig": "3.1.0",
-		"prettier": "3.9.10",
-		"sass-embedded": "1.107.1",
-		"tailwindcss": "4.3.3",
+		"prettier": "3.10.1",
+		"sass-embedded": "1.108.2",
+		"tailwindcss": "4.3.5",
 		"typescript": "7.0.2",
-		"vite": "8.3.5",
+		"vite": "8.4.1",
 		"vite-plugin-live-reload": "4.0.0"
 	},
 	"dependencies": {
