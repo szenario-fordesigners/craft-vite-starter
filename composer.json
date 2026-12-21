@@ -18,8 +18,8 @@
     "rss": "https://craftcms.com/changelog.rss"
   },
   "require": {
-    "craftcms/ckeditor": "5.10.0",
-    "craftcms/cms": "5.12.5",
+    "craftcms/ckeditor": "5.11.2",
+    "craftcms/cms": "5.12.6",
     "nystudio107/craft-vite": "5.0.2",
     "vlucas/phpdotenv": "5.8.1"
   },
