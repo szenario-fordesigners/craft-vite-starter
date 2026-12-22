@@ -1,4 +1,4 @@
-@use "index.scss";
+@import "./index.css";
 
 :root {
 	font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
@@ -12,8 +12,8 @@
 	-moz-osx-font-smoothing: grayscale;
 	-webkit-text-size-adjust: 100%;
 }
-// lazyish (passive mode) fade-in for non-priority images from _includes/components/image.twig.
-// Scoped to scripting so images stay visible when JS is off.
+/* lazyish (passive mode) fade-in for non-priority images from _includes/components/image.twig. */
+/* Scoped to scripting so images stay visible when JS is off. */
 @media (scripting: enabled) {
 	.lazyload {
 		transition: opacity 0.3s;
